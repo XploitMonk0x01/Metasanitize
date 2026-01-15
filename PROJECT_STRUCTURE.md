@@ -41,6 +41,11 @@ C:\Users\smwlc\proj\Cyber\
 │   │   ├── 📄 __init__.py
 │   │   └── 📄 generator.py         # Realistic fake metadata
 │   │
+│   ├── 📁 gui/                     # Graphical User Interface
+│   │   ├── 📄 __init__.py
+│   │   ├── 📄 app.py               # App entry point & styling
+│   │   └── 📄 main_window.py       # Main interaction logic
+│   │
 │   ├── 📁 cli/                     # Command-line interface
 │   │   ├── 📄 __init__.py
 │   │   └── 📄 main.py              # Click-based CLI (scan, clean, inject, diff)
@@ -61,6 +66,7 @@ C:\Users\smwlc\proj\Cyber\
 | Category               | Files  | Lines of Code (est.) |
 | ---------------------- | ------ | -------------------- |
 | **Core Engine**        | 3      | ~800                 |
+| **GUI Interface**      | 2      | ~900                 |
 | **Handlers**           | 7      | ~1,400               |
 | **Privacy & Profiles** | 2      | ~600                 |
 | **CLI & Utils**        | 2      | ~500                 |
@@ -91,9 +97,7 @@ C:\Users\smwlc\proj\Cyber\
 
 ### 🎯 Usage
 
-1. **metasanitize/cli/main.py** - CLI commands
-2. **metasanitize/**main**.py** - Run as module
-3. **setup.py** - Install as package
+gui/app.py** - GUI Application launcher 2. **metasanitize/cli/main.py** - CLI commands 3. **metasanitize/cli/main.py** - CLI commands 2. **metasanitize/**main**.py** - Run as module 3. **setup.py\*\* - Install as package
 
 ## Module Dependencies
 

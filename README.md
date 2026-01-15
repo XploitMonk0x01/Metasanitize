@@ -9,7 +9,7 @@ A comprehensive metadata extraction and sanitization tool designed for privacy p
 - **Dummy Metadata Injection**: Replace real metadata with realistic fake data
 - **Safe Operations**: Dry-run mode, automatic backups to `.originals/`
 - **Batch Processing**: Recursive folder cleaning with parallel processing
-- **GUI Application**: Modern PySide6 interface with drag-and-drop
+- **Modern GUI Application**: Sleek, card-based interface with dark mode
 - **CLI Tool**: 4 commands - scan, clean, inject, diff
 
 ## Installation
@@ -66,7 +66,8 @@ python -m metasanitize
 **GUI Features:**
 
 - 📁 Drag & drop file support
-- 🔍 One-click metadata scanning
+- �️ **Modern Card Layout**: Clean, organized interface
+- �🔍 One-click metadata scanning
 - 🛡️ Visual privacy risk indicator (0-100)
 - 🧹 Clean metadata with backup
 - 💉 Inject dummy metadata with profile selection

@@ -3,12 +3,12 @@
 ## Architecture Overview
 
 ```
-┌─────────────────────────────────────────────────────────────┐
-│                       CLI Interface                          │
-│  (Click-based commands: scan, clean, inject, diff)          │
-└────────────────┬────────────────────────────────────────────┘
-                 │
-┌────────────────▼────────────────────────────────────────────┐
+┌─────────────────────────────┐   ┌─────────────────────────────┐
+│       GUI Interface         │   │       CLI Interface         │
+│ (PySide6 / Modern Card UI)  │   │  (Click-based commands)     │
+└──────────────┬──────────────┘   └──────────────┬──────────────┘
+               │                                 │
+┌──────────────▼─────────────────────────────────▼──────────────┐
 │                   Core Engine Layer                          │
 │  • MetadataEngine: Orchestrates all operations               │
 │  • BackupManager: Handles file backups and restoration       │
@@ -51,7 +51,22 @@ Data Models (Pydantic)
 - Coordinate between privacy analyzer and handlers
 - Error handling and result aggregation
 
-### 2. Format Handlers (`handlers/`)
+### 2. GUI Application (`gui/`)
+
+**Role**: Interactive user interface
+
+**Components**:
+
+- **MetaSanitizeApp** (`app.py`): Application entry point, QStyleSheet theming.
+- **MainWindow** (`main_window.py`): Main card-based layout logic.
+- **WorkerThread**: Handles long-running tasks (scanning, cleaning) to keep UI responsive.
+
+**Design Pattern**:
+
+- **Card-Based UI**: Uses custom `Card` widgets for modular layout.
+- **Responsive Threading**: All file operations run in background QThreads.
+
+### 3. Format Handlers (`handlers/`)
 
 **Role**: Format-specific metadata extraction/modification
 
